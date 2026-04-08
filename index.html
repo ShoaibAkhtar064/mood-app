@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mood App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Mood Activity App</h1>
+
+      <label for="mood">How are you feeling today?</label>
+      <select id="mood" name="mood">
+        <option value="">Select your mood</option>
+        <option value="happy">Happy 😊</option>
+        <option value="sad">Sad 😢</option>
+        <option value="bored">Bored 😐</option>
+      </select>
+
+      <button onclick="suggestActivity()">Get Activity</button>
+
+      <p id="result"></p>
+
+      <script src="script.js"></script>
+    </div>
+  </body>
+</html>
